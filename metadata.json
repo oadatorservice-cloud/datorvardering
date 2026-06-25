@@ -1,0 +1,6 @@
+{
+  "name": "Datorvärdering",
+  "description": "Värdera din dator, generera annonstext för Blocket/Facebook Marketplace och hitta begagnade datorer i ditt närområde.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
